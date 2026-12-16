@@ -3,3 +3,9 @@ networkx
 requests
 pyspellchecker
 nltk
+
+[hermit]
+hermitpy
+
+[owlready]
+owlready2>=0.51
